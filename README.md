@@ -1,7 +1,7 @@
 # Amazon E-commerce Sales Analysis | Power BI Dashboard
 
 Final Project - Data Analysis Diploma | Smart Investment Solution (SIS)
-Instructor: Eng. Omar Mokhtar
+Instructor: Eng. Ahmed Elsabaawy
 
 ## 📊 Project Overview
 Interactive Power BI dashboard to analyze Amazon e-commerce sales in India, covering revenue, profit, customer behavior, payment methods, and geographic performance.
@@ -9,7 +9,7 @@ Interactive Power BI dashboard to analyze Amazon e-commerce sales in India, cove
 ## 📁 Dataset
 - Source: Kaggle - Amazon E-commerce Dataset
 - Rows: 100,000+
-- Link: [Download Dataset from Google Drive](حطي لينك الدرايف هنا)
+- Link: [Download Dataset from Google Drive]https://drive.google.com/file/d/17AZd65q2qoe5tWsZc4HINv90ZIlzG3Jf/view?usp=drive_link
 
 ## 🛠️ Tools Used
 - Power BI - Dashboard & DAX
@@ -19,7 +19,6 @@ Interactive Power BI dashboard to analyze Amazon e-commerce sales in India, cove
 
 ## 🧮 DAX Measures Created
 - Total Revenue = SUM(Sales[revenue])
-- Total Profit = SUM(Sales[profit])
 - Total Orders = COUNTROWS(Sales)
 - Avg Order Value = DIVIDE([Total Revenue], [Total Orders])
 - Avg Rating = AVERAGE(Sales[rating])
