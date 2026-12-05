@@ -29,7 +29,7 @@ Interactive Power BI dashboard to analyze Amazon e-commerce sales in India, cove
 KPIs, Total Revenue by Category, Revenue Trend by Month, Top Products.
 
 ### 2. Location & Brand Analysis
-Sales by City (Map), Top Brands, Rating by Category, Customer Distribution.
+Sales by City (Map), Top Brands, Rating by Category.
 
 ## 💡 Key Insights
 - Electronics is the highest revenue category.
